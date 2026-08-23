@@ -1,4 +1,4 @@
-# Swing & A Deep Drive: MLB Statistical Analysis & Variance Modeling
+
 # Swing & A Deep Drive: Exploring the Statistician's Heaven of the MLB ⚾🍁
 
 **Author:** Aymane BELHADDAOUI
